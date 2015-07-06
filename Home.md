@@ -14,15 +14,20 @@ $scope.agregar = function(){
 ```
 #En el .html
 ```
+<head>
+   <script src="archivoController.js"/>
+   <script src="libreriaAngular.js.js"/>
+</head>
 <body ng-app="modulo1">
 <div ng-controller="NombreControlador">
 <ul>
-<li ng-repeat="item in lista">
-<input type="checkbox" ng-model="item.seleccionado"/>
-<span>{{item.texto}}</span>
-</li>
+    <li ng-repeat="item in lista">
+      <input type="checkbox" ng-model="item.seleccionado"/>
+      <span>{{item.texto}}</span>
+    </li>
 </ul>
 <input type="text" ng-model="nombreVariable"/>
 <input type="button" ng-click="agregar"/>
-
+</div>
+</body>
 
