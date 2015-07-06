@@ -4,6 +4,6 @@ angular.module("modulo1");//instanciar un modulo dentro de otro modulo
 ##Crear controlador
 ```
 myApp.controller('NombreControlador',['$scope',function($scope){
-$scope
+$scope.lista=[{texto:"prueba1",seleccionado:true},{texto:"prueba2",seleccionado:false}];
 }
 ```
