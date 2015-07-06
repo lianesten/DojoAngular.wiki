@@ -1,2 +1,5 @@
 var m = angular.module("modulo1",[]); //dentro de los corchetes se pasan las variables comaprtidas entre modulos<br />
 angular.module("modulo1");//instanciar un modulo dentro de otro modulo
+myApp.controller('NombreControlador',['$scope',function($scope){
+> > $scope
+}
