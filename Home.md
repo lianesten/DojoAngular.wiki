@@ -13,6 +13,15 @@ $scope.agregar = function(){
 }]);
 }
 ```
+#Directivas
+Son la personalizacion de etiquetas HTML y sus atributos. dentro del archivio del controlador:
+```
+m.directive("nombreDirectiva",function(){
+  return
+})
+```
+
+
 #En el .html
 ```
 <head>
