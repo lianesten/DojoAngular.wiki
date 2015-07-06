@@ -12,8 +12,12 @@ $scope.lista=[{texto:"prueba1",seleccionado:true},{texto:"prueba2",seleccionado:
 <body ng-app="modulo1">
 <div ng-controller="NombreControlador">
 <ul>
-<li>
+<li ng-repeat="item in lista">
+<input type="checkbox" ng-model="item.seleccionado"/>
 <span>{{item.texto}}</span>
 </li>
 </ul>
-```
+<input type="text" ng-model="nombreVariable"/>
+<input type="button" ng-click="agregar"/>
+
+
