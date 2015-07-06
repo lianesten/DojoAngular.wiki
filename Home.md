@@ -8,6 +8,7 @@ $scope.lista=[{texto:"prueba1",seleccionado:true},{texto:"prueba2",seleccionado:
 });
 $scope.agregar = function(){
    $scope.lista.push({texto:$scope.texto,seleccionado:false});
+   $scope.texto="";
 }
 }]);
 }
