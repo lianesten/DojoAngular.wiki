@@ -27,7 +27,7 @@ $scope.agregar = function(){
     </li>
 </ul>
 <input type="text" ng-model="nombreVariable"/>
-<input type="button" ng-click="agregar"/>
+<input type="button" ng-click="agregar()"/>
 </div>
 </body>
 
